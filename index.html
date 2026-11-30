@@ -1,0 +1,527 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CYBERSHIELD | Cyber Security</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="cyber-background">
+    <div class="network-grid"></div>
+    <div class="network-glow glow-one"></div>
+    <div class="network-glow glow-two"></div>
+</div>
+
+    <header>
+        <div class="logo">🛡 CYBERSHIELD</div>
+
+                <nav>
+    <a href="#home" data-translate="accueil">Accueil</a>
+    <a href="#threats" data-translate="menaces">Menaces</a>
+    <a href="#conseils" data-translate="protection">Protection</a>
+    <a href="#quiz" data-translate="quiz">Quiz</a>
+</nav>
+
+        <div class="language-selector">
+            <button onclick="changeLanguage('fr')">FR</button>
+            <button onclick="changeLanguage('ar')">AR</button>
+            <button onclick="changeLanguage('en')">EN</button>
+        </div>
+    </header>
+<section class="dashboard" id="dashboard">
+
+    <div class="dashboard-header">
+        <h2 data-translate="monitor">CYBERSHIELD MONITOR</h2>
+        <span class="system-online" data-translate="online">● SYSTEM ONLINE</span>
+    </div>
+
+    <div class="dashboard-cards">
+
+        <div class="dashboard-card">
+            <span>🛡️</span>
+            <h3 id="dashboardStatus" class="status-active">ACTIVE</h3>
+            <p data-translate="status">Protection Status</p>
+        </div>
+
+        <div class="dashboard-card">
+            <span>🚨</span>
+            <h3 id="dashboardAttacks">0</h3>
+            <p data-translate="attacks">Blocked Attacks</p>
+        </div>
+
+        <div class="dashboard-card">
+            <span>🌐</span>
+            <h3>04</h3>
+            <p data-translate="modules">Security Modules</p>
+
+        </div>
+
+        <div class="dashboard-card">
+            <span>📡</span>
+            <h3>LIVE</h3>
+            <p data-translate="simulation">Simulation Status</p>
+        </div>
+
+    </div>
+</section>
+
+    <main>
+        <section class="hero" id="home">
+            <div class="hero-content">
+                <p class="welcome" data-translate="welcome">BIENVENUE DANS LE MONDE CYBER</p>
+
+                <h1>
+    <span data-translate="heroTitle">Protégez votre monde</span>
+    <span data-translate="heroDigital">numérique</span>
+</h1>
+
+                <p class="description" data-translate="heroDescription">
+    Découvrez les dangers du réseau informatique
+    et apprenez à protéger vos données personnelles.
+</p>
+
+                <a href="#threats" class="btn" data-translate="startNow">Commencer maintenant →</a>
+            </div>
+
+            
+<div class="cyber-scene" id="cyberScene">
+
+    <div class="scene-title" data-translate="defenseTitle">CYBER DEFENSE SYSTEM</div>
+
+    <div class="virus-field">
+        <span class="virus virus-one">🦠</span>
+        <span class="virus virus-two">☣️</span>
+        <span class="virus virus-three">🦠</span>
+        <span class="virus virus-four">☣️</span>
+    </div>
+
+    <div class="main-shield">
+        <svg viewBox="0 0 120 140" width="130">
+            <path d="M60 5 L108 25 V62 C108 95 85 119 60 135 C35 119 12 95 12 62 V25 Z"
+                  fill="#087ed1" stroke="#55caff" stroke-width="5"/>
+            <path d="M60 18 L95 33 V62 C95 85 79 105 60 118 C41 105 25 85 25 62 V33 Z"
+                  fill="#102b4b" stroke="#a9eaff" stroke-width="2"/>
+            <path d="M43 68 L55 80 L80 51"
+                  fill="none" stroke="#62eaff" stroke-width="8"
+                  stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        <span class="shield-label" data-translate="protected">PROTECTED</span>
+    </div>
+
+    <div class="defense-wave"></div>
+
+    <div class="attack-counter">
+        <span data-translate="blockedLabel">Attacks blocked</span>
+        <strong id="attackCount">0</strong>
+    </div>
+
+    <button class="defense-button" id="defenseButton" data-translate="activate">
+    ACTIVATE DEFENSE
+</button>
+
+    <p class="system-status" id="systemStatus" data-translate="standby">
+    SYSTEM: STANDBY
+</p>
+
+</div>
+
+        </section>
+
+        <section class="info" id="threats">
+            <h2 data-translate="threatsTitle">Les menaces informatiques</h2>
+            <p data-translate="threatsSubtitle">Découvrez les risques qui peuvent menacer votre sécurité.</p>
+
+            
+<div class="cards">
+
+    <!-- VIRUS -->
+    <article class="card">
+        <img src="images/virus.jpg" alt="Virus informatique" class="threat-image">
+        <h3 data-translate="virusTitle">Virus informatique</h3>
+        <p data-translate="virusDesc">Un programme malveillant qui peut endommager votre ordinateur.</p>
+
+        <button onclick="showThreat('virusDetails')" data-translate="learnMore">
+    En savoir plus
+</button>
+
+        <div id="virusDetails" class="threat-details">
+    <h4 data-translate="virusWhat">Qu'est-ce qu'un virus ?</h4>
+    <p data-translate="virusExplanation">
+        Un virus informatique est un logiciel malveillant
+        qui peut infecter les fichiers et perturber le fonctionnement
+        d'un ordinateur.
+    </p>
+
+    <h4 data-translate="dangers">Les dangers :</h4>
+    <ul>
+        <li data-translate="virusDanger1">Supprimer ou modifier des fichiers.</li>
+        <li data-translate="virusDanger2">Ralentir l'ordinateur.</li>
+        <li data-translate="virusDanger3">Voler certaines informations.</li>
+    </ul>
+
+    <h4 data-translate="protectionTitle">Protection :</h4>
+    <p data-translate="virusProtection">
+        Utiliser un antivirus et éviter les fichiers inconnus.
+    </p>
+</div>
+</article>
+
+    <!-- PHISHING -->
+    <article class="card">
+        <img src="images/phishing.jpg" alt="Attaque de phishing" class="threat-image">
+        <h3 data-translate="phishingTitle">Phishing</h3>
+        <p data-translate="phishingDesc">Une technique utilisée pour voler vos informations personnelles.</p>
+
+        <button onclick="showThreat('phishingDetails')" data-translate="learnMore">
+    En savoir plus
+</button>
+
+        <div id="phishingDetails" class="threat-details">
+    <h4 data-translate="phishingWhat">Qu'est-ce que le phishing ?</h4>
+    <p data-translate="phishingExplanation">
+        Le phishing est une technique de fraude qui utilise
+        de faux messages ou sites web pour tromper les utilisateurs.
+    </p>
+
+    <h4 data-translate="phishingSigns">Les signes :</h4>
+    <ul>
+        <li data-translate="phishingSign1">Un message urgent ou suspect.</li>
+        <li data-translate="phishingSign2">Un lien inconnu.</li>
+        <li data-translate="phishingSign3">Une demande de mot de passe.</li>
+    </ul>
+
+    <h4 data-translate="protectionTitle">Protection :</h4>
+    <p data-translate="phishingProtection">
+        Vérifier l'expéditeur et ne jamais partager ses mots de passe.
+    </p>
+</div>
+</article>
+
+    <!-- PIRATAGE -->
+    <article class="card">
+        <img src="images/piratage.jpg" alt="Piratage informatique" class="threat-image">
+        <h3 data-translate="hackingTitle">Piratage informatique</h3>
+        <p data-translate="hackingDesc">Un accès non autorisé à un système informatique.</p>
+
+        <button onclick="showThreat('piratageDetails')" data-translate="learnMore">
+    En savoir plus
+</button>
+
+    <div id="piratageDetails" class="threat-details">
+    <h4 data-translate="hackingWhat">Qu'est-ce que le piratage ?</h4>
+    <p data-translate="hackingExplanation">
+        Le piratage informatique désigne l'accès à un système
+        sans autorisation, souvent dans le but de consulter,
+        modifier ou voler des données.
+    </p>
+
+    <h4 data-translate="hackingRisks">Les risques :</h4>
+    <ul>
+        <li data-translate="hackingRisk1">Vol de données personnelles.</li>
+        <li data-translate="hackingRisk2">Accès aux comptes privés.</li>
+        <li data-translate="hackingRisk3">Perte ou modification des fichiers.</li>
+    </ul>
+
+    <h4 data-translate="protectionTitle">Protection :</h4>
+    <p data-translate="hackingProtection">
+        Utiliser des mots de passe forts et activer
+        la double authentification.
+    </p>
+</div>
+</article>
+
+</div>
+</section>
+
+
+        <section class="info" id="protection">
+            
+        </section>
+<section class="conseils" id="conseils">
+
+    <div class="section-title">
+        <h2 data-translate="adviceTitle">Conseils de sécurité</h2>
+<p data-translate="adviceSubtitle">Protégez vos appareils et vos informations personnelles.</p>
+    </div>
+
+    <div class="cards">
+
+        <article class="card conseil-card">
+            <img src="images/password.jpg" alt="Mot de passe fort">
+            <h3 data-translate="advice1Title">1. Utiliser un mot de passe fort</h3>
+            <p data-translate="advice1Desc">
+    Un mot de passe fort protège vos comptes contre
+    les tentatives de piratage.
+</p>
+        <h4 data-translate="recommendations">Nos recommandations :</h4>
+            <ul>
+    <li data-translate="passwordTip1">Utilisez au moins 12 caractères.</li>
+    <li data-translate="passwordTip2">Mélangez majuscules, minuscules, chiffres et symboles.</li>
+    <li data-translate="passwordTip3">Évitez votre nom et votre date de naissance.</li>
+    <li data-translate="passwordTip4">Ne réutilisez pas le même mot de passe.</li>
+</ul>
+            <h4 data-translate="exampleTitle">Exemple :</h4>
+            <p data-translate="passwordExample">Préférez une phrase secrète longue et unique plutôt que 123456.</p>
+        </article>
+
+        <article class="card conseil-card">
+            <img src="images/2fa.jpg" alt="Authentification à deux facteurs">
+            <h3 data-translate="advice2Title">2. Activer la double authentification</h3>
+            <p data-translate="advice2Desc">
+    La 2FA ajoute une deuxième vérification
+    pour sécuriser votre compte.
+</p>
+            <h4 data-translate="howItWorks">Comment ça marche ?</h4>
+            <ul>
+    <li data-translate="twoFATip1">Entrez votre mot de passe.</li>
+    <li data-translate="twoFATip2">Recevez un code de vérification ou utilisez une application.</li>
+    <li data-translate="twoFATip3">Confirmez votre identité.</li>
+</ul>
+            <h4 data-translate="whyUseIt">Pourquoi l'utiliser ?</h4>
+            <p data-translate="twoFAReason">
+    Même si quelqu'un découvre votre mot de passe,
+    il aura plus de difficulté à accéder à votre compte.
+</p>
+        </article>
+
+        <article class="card conseil-card">
+            <img src="images/links.jpg" alt="Liens suspects">
+          <h3 data-translate="advice3Title">3. Éviter les liens suspects</h3>
+
+<p data-translate="advice3Desc">
+    Certains liens peuvent conduire vers de faux sites
+    créés pour voler vos informations.
+</p>
+
+<h4 data-translate="dangerSigns">Les signes de danger :</h4>
+<ul>
+    <li data-translate="linkSign1">Un message qui demande une action urgente.</li>
+    <li data-translate="linkSign2">Une adresse web étrange ou mal orthographiée.</li>
+    <li data-translate="linkSign3">Une demande de mot de passe ou de données bancaires.</li>
+    <li data-translate="linkSign4">Un expéditeur inconnu.</li>
+</ul>
+
+<h4 data-translate="whatToDo">Que faire ?</h4>
+<p data-translate="linkAction">
+    Ne cliquez pas. Vérifiez l'adresse du site
+    et contactez l'organisme par un moyen officiel.
+</p>  
+        </article>
+
+        <article class="card conseil-card">
+    <img src="images/update.jpg" alt="Mise à jour du système">
+
+    <h3 data-translate="advice4Title">4. Mettre à jour le système</h3>
+
+    <p data-translate="advice4Desc">
+        Les mises à jour corrigent les failles de sécurité
+        et améliorent le fonctionnement de l'ordinateur.
+    </p>
+
+    <h4 data-translate="bestPractices">Les bonnes pratiques :</h4>
+
+    <ul>
+        <li data-translate="updateTip1">Activez les mises à jour automatiques.</li>
+        <li data-translate="updateTip2">Mettez à jour Windows et vos logiciels.</li>
+        <li data-translate="updateTip3">Utilisez un antivirus à jour.</li>
+        <li data-translate="updateTip4">Téléchargez les programmes depuis des sources fiables.</li>
+    </ul>
+
+    <h4 data-translate="rememberTitle">À retenir :</h4>
+
+    <p data-translate="updateWarning">
+        Un système non mis à jour peut être plus vulnérable
+        aux nouvelles menaces.
+    </p>
+</article>
+    </div>
+</section>
+        
+   <section class="cyber-quiz" id="quiz"> 
+<h2 data-translate="quizTitle">🧠 CYBER QUIZ</h2>
+   <p data-translate="quizDescription">
+    Testez vos connaissances en cybersécurité !
+</p>
+
+    <div class="quiz-box">
+        <div class="quiz-progress">
+            <span id="questionNumber">Question 1 / 5</span>
+            <span id="quizPoints">Score : 0</span>
+        </div>
+
+        <div class="progress-track">
+            <div id="progressBar"></div>
+        </div>
+
+        <h3 id="questionText">Question</h3>
+
+        <div id="answerButtons" class="answer-buttons"></div>
+
+        <p id="quizFeedback"></p>
+
+        <button id="nextQuestion" class="next-message" disabled>
+            Question suivante →
+        </button>
+    </div>
+</section>
+
+    </main>
+
+
+<section class="phishing-game" id="phishing">
+    <p class="game-label" data-translate="gameLabel">INTERACTIVE CYBER GAME</p>
+    <h2 data-translate="phishingTitle">🎣 Phishing Detective</h2>
+    <p class="game-intro" data-translate="phishingIntro">
+        Saurez-vous reconnaître un message frauduleux ?
+    </p>
+
+    <div class="email-box">
+        <div class="email-header">
+            <span data-translate="newMessage">📩 Nouveau message</span>
+            <span data-translate="simulation">Simulation</span>
+        </div>
+
+        <p><strong data-translate="fromLabel">De :</strong> <span id="sender">security@example.com</span></p>
+        <p><strong data-translate="subjectLabel">Objet :</strong> <span id="subject">Vérification de votre compte</span></p>
+
+        <div class="email-message" id="emailMessage">
+            Votre compte nécessite une vérification.
+            Cliquez sur le lien pour continuer.
+        </div>
+    </div>
+
+    <p class="game-question" data-translate="gameQuestion">Quel est votre choix ?</p>
+
+    <div class="game-buttons">
+        <button onclick="checkPhishing(true)" data-translate="fraudulentButton">⚠️ Message frauduleux</button>
+        <button onclick="checkPhishing(false)" data-translate="legitimateButton">✅ Message légitime</button>
+    </div>
+
+    <div id="gameFeedback"></div>
+
+    <button class="next-message" onclick="nextEmail()" data-translate="nextMessage">
+        Message suivant →
+    </button>
+
+    <p class="game-score">
+        <span data-translate="scoreLabel">Score :</span>
+        <strong id="gameScore">0</strong> / 3
+    </p>
+</section>
+
+
+
+<section class="security-lab" id="lab">
+    <p class="game-label" data-translate="labLabel">INTERACTIVE NETWORK SIMULATION</p>
+    <h2 data-translate="labTitle">🧪 SECURITY LAB</h2>
+    <p data-translate="labDescription">Testez le fonctionnement d'un pare-feu (Firewall).</p>
+
+    <div class="lab-box">
+        <div class="network-device">
+            <span>💻</span>
+            <strong data-translate="labComputer">Ordinateur</strong>
+        </div>
+
+        <div class="connection-line">➜</div>
+
+        <div class="firewall-device">
+            <span>🧱</span>
+            <strong>FIREWALL</strong>
+        </div>
+
+        <div class="connection-line">➜</div>
+
+        <div class="network-device">
+            <span>🌐</span>
+            <strong data-translate="labNetwork">Réseau</strong>
+        </div>
+    </div>
+
+
+<div class="lab-stats">
+
+    <div class="lab-stat-card">
+        <span>🏆</span>
+        <h3 id="firewallScore">0</h3>
+        <p data-translate="labScore">SCORE</p>
+    </div>
+
+    <div class="lab-stat-card">
+        <span>📋</span>
+        <h3 id="firewallAnswered">0 / 4</h3>
+        <p data-translate="labAnswered">QUESTIONS ANSWERED</p>
+    </div>
+
+</div>
+
+    <div class="connection-card">
+        <h3 data-translate="labNewConnection">Nouvelle connexion détectée</h3>
+        <p id="connectionType">Connexion HTTPS sécurisée</p>
+        <p id="connectionPort">Port : 443</p>
+
+        <div class="lab-buttons">
+            <button onclick="checkFirewall(true)" data-translate="labAllow">Autoriser</button>
+            <button onclick="checkFirewall(false)" data-translate="labBlock">Bloquer</button>
+        </div>
+
+        <p id="firewallResult"></p>
+
+       <button id="nextConnectionButton" class="next-message"
+        onclick="nextConnection()" data-translate="labNext">
+    Connexion suivante →
+</button>
+    </div>
+</section>
+
+
+
+<section class="challenge" id="challenge">
+
+    <div class="section-title">
+        <h2 data-translate="challengeTitle">CYBER SECURITY CHALLENGE</h2>
+        <p data-translate="challengeDescription">Testez vos connaissances en cybersécurité !</p>
+    </div>
+
+    <div class="challenge-box">
+
+        <div class="challenge-header">
+    <span data-translate="challengeMission">MISSION : PROTÉGER LE SYSTÈME</span>
+    <span id="challengeProgress">Question 1 / 4</span>
+    <span id="challengePoints">Score : 0</span>
+</div>
+
+        <h3 id="challengeQuestion">
+            Vous utilisez le mot de passe 123456.
+            Que devez-vous faire ?
+        </h3>
+
+        <div class="challenge-options" id="challengeOptions">
+            <button onclick="answerChallenge(0)">Garder le même mot de passe</button>
+            <button onclick="answerChallenge(1)">Créer un mot de passe fort et unique</button>
+            <button onclick="answerChallenge(2)">Partager le mot de passe</button>
+        </div>
+
+        <p id="challengeFeedback"></p>
+
+        <button id="challengeNext" onclick="nextChallenge()" style="display:none;">
+            Question suivante
+        </button>
+
+        <div id="challengeResult" style="display:none;">
+            <h3 data-translate="challengeResult">MISSION TERMINÉE !</h3>
+            <p id="challengeScore"></p>
+            <button onclick="restartChallenge()" data-translate="challengeRestart">Recommencer</button>
+        </div>
+
+    </div>
+</section>
+
+    <footer>
+        <p>© 2026 CYBERSHIELD | Votre sécurité, notre priorité.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
